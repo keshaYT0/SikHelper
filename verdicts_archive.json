@@ -1,0 +1,153 @@
+[
+  {
+    "timestamp": "22:06:30",
+    "nicknames": [
+      "kesha",
+      "22jyt",
+      "yupie"
+    ],
+    "duration": "1",
+    "reason": "18",
+    "verdict": "> Бан 1 день:\n`kesha` (18+ контент)\n`yupie` (мат)"
+  },
+  {
+    "timestamp": "22:05:18",
+    "nicknames": [
+      "Nevol",
+      "AdminX",
+      "Vika9"
+    ],
+    "duration": "1",
+    "reason": "ос ",
+    "verdict": "> Бан 1 день:\n`Nevol` (оск)\n`Vika9` (мат)"
+  },
+  {
+    "timestamp": "21:51:15",
+    "nicknames": [
+      "Indosaurus"
+    ],
+    "duration": "2",
+    "reason": "ос пред-жб",
+    "verdict": "> Бан 2 дня:\n`Indosaurus` (оск, пред-жб)"
+  },
+  {
+    "timestamp": "21:49:50",
+    "nicknames": [
+      "Florist_Sheelman"
+    ],
+    "duration": "3",
+    "reason": "ам пред-жб",
+    "verdict": "> Бан 3 дня:\n`Florist_Sheelman` (актив меж, пред-жб)"
+  },
+  {
+    "timestamp": "21:48:36",
+    "nicknames": [
+      "Cown_RMS"
+    ],
+    "duration": "3",
+    "reason": "мат-х2 пред-жб",
+    "verdict": "> Бан 3 дня:\n`Cown_RMS` (мат-х2, пред-жб)"
+  },
+  {
+    "timestamp": "21:47:07",
+    "nicknames": [
+      "Indoraptor_3003",
+      "rurk_Dobri",
+      "Tangiro",
+      "samnra223"
+    ],
+    "duration": "3",
+    "reason": "мат-х2 ос",
+    "verdict": "> Бан 1 день:\n`samnra223` (мат)"
+  },
+  {
+    "timestamp": "21:46:51",
+    "nicknames": [
+      "Indoraptor_3003",
+      "rurk_Dobri",
+      "Tangiro",
+      "samnra223"
+    ],
+    "duration": "3",
+    "reason": "мат-х2 ос",
+    "verdict": "> Бан 1 день:\n`samnra223` (мат)"
+  },
+  {
+    "timestamp": "21:46:39",
+    "nicknames": [
+      "Indoraptor_3003",
+      "rurk_Dobri",
+      "Tangiro",
+      "samnra223"
+    ],
+    "duration": "3",
+    "reason": "мат-х2 ос",
+    "verdict": "> Бан 1 день:\n`samnra223` (мат)"
+  },
+  {
+    "timestamp": "20:27:22",
+    "nicknames": [
+      "aosmsl3333"
+    ],
+    "duration": "",
+    "reason": "",
+    "verdict": "> Бан 1 день:\n`aosmsl3333` (мат)"
+  },
+  {
+    "timestamp": "20:26:14",
+    "nicknames": [
+      "jaguarazna"
+    ],
+    "duration": "",
+    "reason": "",
+    "verdict": "> Бан 3 дня:\n`jaguarazna` (кос+пред-жб)"
+  },
+  {
+    "timestamp": "20:24:22",
+    "nicknames": [
+      "FHY-LVARIL"
+    ],
+    "duration": "",
+    "reason": "",
+    "verdict": "> Бан 1 день:\n`FHY-LVARIL` (оск)"
+  },
+  {
+    "timestamp": "20:23:39",
+    "nicknames": [
+      "AntonBatin"
+    ],
+    "duration": "",
+    "reason": "",
+    "verdict": "> Бан 2 дня:\n`AntonBatin` (оск, +пред-жб)"
+  },
+  {
+    "timestamp": "20:22:30",
+    "nicknames": [
+      "magathaur"
+    ],
+    "duration": "",
+    "reason": "",
+    "verdict": "> Бан 7 дней:\n`magathaur` (месть, +пред-жб)"
+  },
+  {
+    "timestamp": "19:41:59",
+    "nicknames": [],
+    "duration": "",
+    "reason": "",
+    "verdict": ""
+  },
+  {
+    "timestamp": "19:41:59",
+    "nicknames": [],
+    "duration": "",
+    "reason": "",
+    "verdict": ""
+  },
+  {
+    "timestamp": "19:41:59",
+    "nicknames": [],
+    "duration": "",
+    "reason": "",
+    "verdict": ""
+  }
+]
